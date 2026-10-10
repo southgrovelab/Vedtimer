@@ -15,7 +15,7 @@
  *
  * Pinnar:
  *   PA0  TIM2_CH1 (AF2)  PWM till motor via Q1
- *   PB1  utgång          lysdiod D4 (aktiv hög)
+ *   PB9  utgång          lysdiod D4 (aktiv hög), ställs in i config.h
  *   PC13 ingång/EXTI13   SW2 (aktiv låg, extern pull-up R3)
  *   PA3–PA7, PB0         DIP 1–6 (aktiv låg, interna pull-ups bara vid avläsning)
  *   PA8                  DIP 8, motor på/av (aktiv låg)
@@ -54,8 +54,6 @@ static void gpio_af(GPIO_TypeDef *port, uint32_t pin, uint32_t af)
 
 /* ---- Pinnar -------------------------------------------------------------- */
 
-#define LED_PORT        GPIOB
-#define LED_PIN         1U
 #define MOTOR_PORT      GPIOA
 #define MOTOR_PIN       0U
 #define BUTTON_PORT     GPIOC

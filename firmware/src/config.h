@@ -41,6 +41,12 @@
 #define MOTOR_PWM_HZ            20000
 #define MOTOR_DUTY_PERCENT      100
 
+/* ---- Lysdiod D4 ------------------------------------------------------- */
+
+/* Port och pinne för lysdioden som blinkar vid larm (stift 46 = PB9). */
+#define LED_PORT                GPIOB
+#define LED_PIN                 9U
+
 /* ---- Knapp ------------------------------------------------------------ */
 
 /* Avstudsningstid för SW2 (ms). */
