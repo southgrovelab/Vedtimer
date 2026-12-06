@@ -10,11 +10,11 @@
 /* ---- Timer ------------------------------------------------------------ */
 
 /* Antal minuter som varje aktiverad DIP-switch (1–6) lägger till. */
-#define MINUTES_PER_SWITCH      5
+#define MINUTES_PER_SWITCH      7
 
 /*
  * Testläge: 1 = varje DIP-switch räknas som sekunder i stället för minuter
- * (5 s per switch). Praktiskt när man provar kortet. Sätts normalt via
+ * (7 s per switch). Praktiskt när man provar kortet. Sätts normalt via
  * "make TEST=1" i stället för att ändras här.
  */
 #ifndef TEST_MODE

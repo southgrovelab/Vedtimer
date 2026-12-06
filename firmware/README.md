@@ -7,7 +7,7 @@ Firmware för Vedtimer-kortet med STM32L010C6T6 (schema Rev C).
 | Händelse | Vad som händer |
 |---|---|
 | Batteriet ansluts / reset | D4 blinkar snabbt två gånger. Kortet går sedan till viloläge. |
-| Tryck på SW2 | DIP-switch 1–6 läses av: **5 minuter per aktiverad switch**. D4 blinkar en gång som kvittens och nedräkningen startar. |
+| Tryck på SW2 | DIP-switch 1–6 läses av: **7 minuter per aktiverad switch**. D4 blinkar en gång som kvittens och nedräkningen startar. |
 | Tryck på SW2 utan någon av switch 1–6 aktiverad | D4 blinkar snabbt tre gånger, ingen timer startas. |
 | Nytt tryck på SW2 under nedräkningen | Timern startar om med aktuell DIP-inställning. |
 | Tiden har gått ut | D4 blinkar med 2 Hz i 10 sekunder. Om DIP-switch 8 är på ger motorn två korta pulser, väntar 2 s och ger två korta pulser till. |
@@ -21,8 +21,8 @@ Mellan händelserna ligger processorn i Stop-läge med RTC igång (32,768 kHz-kr
 
 Färdigbyggda filer finns i [`release/`](release/):
 
-- `vedtimer.hex` – vanlig version (5 **minuter** per switch)
-- `vedtimer_test.hex` – testversion (5 **sekunder** per switch), praktisk när man provar kortet
+- `vedtimer.hex` – vanlig version (7 **minuter** per switch)
+- `vedtimer_test.hex` – testversion (7 **sekunder** per switch), praktisk när man provar kortet
 
 ### Med STM32CubeProgrammer
 
