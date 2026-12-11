@@ -1,52 +1,67 @@
 # Vedtimer
 
-En enkel batteridriven timer. Tiden ställs in med DIP-switchar, 7 minuter per påslagen switch, och startas med en knapp. När tiden är ute blinkar en lysdiod och, om man vill, ger en vibrationsmotor några korta pulser. Timern är tänkt för att påminna om att lägga in ett nytt vedträ i vedspisen, men fungerar lika bra vid äggkokning.
+**English** | [Svenska](README.sv.md)
 
-<p align="center"><img src="10_Media/Rendered_Img_400.png" alt="Vedtimer i grön låda med knappen på locket" width="320"></p>
+A simple battery-powered timer. The time is set with DIP switches, 7 minutes per switch turned on, and started with a push button. When the time is up a light strip around the box flashes and, if enabled, a vibration motor gives a few short pulses. The timer is meant as a reminder to put a new log in the wood stove (*ved* is Swedish for firewood), but works just as well for boiling eggs.
 
-## Funktion
+<p align="center"><img src="10_Media/Rendered_Img_400.png" alt="Vedtimer in a green box with the push button on the lid" width="320"></p>
 
-| Händelse | Vad som händer |
+## How it works
+
+| Event | What happens |
 |---|---|
-| Batterierna sätts i | D4 blinkar två gånger, timern är redo |
-| Tryck på knappen | DIP-switch 1–6 läses av (7 min per switch, max 42 min), D4 blinkar en gång och nedräkningen startar |
-| Tryck under nedräkningen | Nedräkningen börjar om med aktuell inställning |
-| Ingen tid inställd | D4 blinkar tre gånger, ingen nedräkning startar |
-| Tiden är ute | D4 blinkar med 2 Hz i 10 s; med switch 8 på ger motorn två korta pulser, paus 2 s, två korta pulser till |
-| Tryck under larmet | Larmet stängs av |
+| Batteries inserted | The light strip flashes twice, the timer is ready |
+| Button pressed | DIP switches 1–6 are read (7 min per switch, max 42 min), the light strip flashes once and the countdown starts |
+| Button pressed during countdown | The countdown restarts with the current setting |
+| No time set | The light strip flashes three times, no countdown starts |
+| Time is up | The light strip flashes at 2 Hz for 10 s; with switch 8 on, the motor gives two short pulses, pauses 2 s, then two more |
+| Button pressed during the alarm | The alarm stops |
 
-Hela bruksanvisningen finns i [`07_User_documentation/`](07_User_documentation/).
+The full user manual (in Swedish) is in [`07_User_documentation/`](07_User_documentation/).
 
-## Mappar
+## Folders
 
-| Mapp | Innehåll |
+| Folder | Contents |
 |---|---|
-| [`03_Firmware/`](03_Firmware/) | Programmet till STM32L010C6T6 (`firmware/`) och färdiga `.hex`-filer för 5 och 7 minuter per switch |
-| [`05_Compliance/`](05_Compliance/) | Datablad för komponenterna på kortet |
-| [`06_Production/`](06_Production/) | Priser och underlag för tillverkning |
-| [`07_User_documentation/`](07_User_documentation/) | Bruksanvisning som PDF, Word och Markdown |
-| [`08_KiCAD_files/`](08_KiCAD_files/) | KiCad-projektet per revision, med BOM och tillverkningsfiler till JLCPCB under `production/` |
-| [`09_3D-files/`](09_3D-files/) | Lådan och stencilhållaren för 3D-utskrift |
-| [`10_Media/`](10_Media/) | Renderingar, bilder och skisser |
+| [`03_Firmware/`](03_Firmware/) | Firmware for the STM32L010C6T6 (`firmware/`) and ready-built `.hex` files for 5 and 7 minutes per switch |
+| [`05_Compliance/`](05_Compliance/) | Datasheets for the components on the board |
+| [`06_Production/`](06_Production/) | Prices and manufacturing documents |
+| [`07_User_documentation/`](07_User_documentation/) | User manual as PDF, Word and Markdown (Swedish) |
+| [`08_KiCAD_files/`](08_KiCAD_files/) | KiCad project per revision, with BOM and JLCPCB manufacturing files under `production/` |
+| [`09_3D-files/`](09_3D-files/) | Enclosure and stencil holder for 3D printing |
+| [`10_Media/`](10_Media/) | Renders, pictures and sketches |
 
-## Hårdvara (Rev D)
+## Hardware (Rev D)
 
-| Del | Komponent |
+| Part | Component |
 |---|---|
-| Mikrokontroller | STM32L010C6T6, i Stop-läge med RTC mellan larmen |
-| Klocka | 32,768 kHz-kristall för RTC |
-| Matning | 3 × AAA via MCP1700 (3,3 V LDO) |
-| Strömförbrukning | cirka 2 µA i viloläge (uppmätt) |
-| Tidsinställning | DIP-switch 1–6 på PA3–PA7 och PB0; switch 8 (motor på/av) på PA8 |
-| Knapp | SW2 på PC13 |
-| Larmlampa | D4 på PB9 |
-| Vibrationsmotor | Si2304 med PWM från PA0, frihjulsdiod SS14 |
-| Programmering | ST-Link via 14-polig STDC14-kontakt (J2) eller 5-polig (J3) |
+| Microcontroller | STM32L010C6T6, in Stop mode with the RTC running between alarms |
+| Clock | 32.768 kHz crystal for the RTC |
+| Power | 3 × AAA through an MCP1700 (3.3 V LDO) |
+| Current draw | about 2 µA when idle (measured) |
+| Time setting | DIP switches 1–6 on PA3–PA7 and PB0; switch 8 (motor on/off) on PA8 |
+| Button | SW2 on PC13 |
+| Alarm light | LED filament in place of D4, on PB9 through R4 (330 Ω) — see below |
+| Vibration motor | Si2304 driven by PWM from PA0, SS14 flyback diode |
+| Programming | ST-Link through the 14-pin STDC14 connector (J2) or the 5-pin header (J3) |
 
-## Programmera kortet
+## Alarm light: LED filament
 
-1. Anslut ST-Link till J2 och sätt i batterierna.
-2. Öppna STM32CubeProgrammer, välj **ST-LINK** med **Mode: Under reset**, och klicka **Connect**.
-3. Ladda ner `03_Firmware/Vedtimer_7_minuter/vedtimer.hex` under **Erasing & Programming**.
+Instead of a single LED sticking up through the lid, the alarm light is a flexible LED filament that runs all the way around the box, in the white band just below the lid. The band is the printed spacer `09_3D-files/Mellanlägg_Med_Ljusslinga.stl`.
 
-Mer om att bygga och ändra programmet finns i [`03_Firmware/firmware/README.md`](03_Firmware/firmware/README.md). Tider, blinkmönster och motorpulser ställs in i `03_Firmware/firmware/src/config.h`.
+| | |
+|---|---|
+| Part | DFRobot Flexible LED Filament, [Mouser 426-FIT0812](https://eu.mouser.com/c/?q=426-FIT0812) ([datasheet](https://www.mouser.com/catalog/additional/DFRobot_FlexibleLEDFilamentChipsPO.pdf)) |
+| Length | 260 mm |
+| Rating | 3 V, 80 mA |
+| Connection | Soldered where D4 was: PB9 → R4 (330 Ω) → filament → GND. No change to the Rev D board or the firmware |
+
+Through R4 the filament gets only a few mA, far below its 80 mA rating. It is therefore dimmer than it could be, but the current stays well within what an STM32 pin may supply. A future revision should drive the filament through a MOSFET, as the vibration motor is driven, to reach full brightness.
+
+## Programming the board
+
+1. Connect the ST-Link to J2 and insert the batteries.
+2. Open STM32CubeProgrammer, select **ST-LINK** with **Mode: Under reset**, and click **Connect**.
+3. Flash `03_Firmware/Vedtimer_7_minuter/vedtimer.hex` under **Erasing & Programming**.
+
+Building and changing the firmware is described in [`03_Firmware/firmware/README.md`](03_Firmware/firmware/README.md) (Swedish). Times, flash patterns and motor pulses are set in `03_Firmware/firmware/src/config.h`.
