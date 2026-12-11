@@ -1,0 +1,37 @@
+Reference,Qty,Value,Footprint,Supplier_Part_number,,Pris styck,Total
+BT1,1,Battery,Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,,,,
+"C1,C2,C14",3,10uF,Capacitor_SMD:C_0805_2012Metric,710-885012107010,,"0,54 kr","1,62 kr"
+"C3,C4,C5,C7,C11,C12",6,100n,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,77-VJ0603Y104JXQPBC ,,"1,54 kr","9,24 kr"
+C6,1,1uF,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,77-VJ0603Y105KXQCWBC,,"1,28 kr","1,28 kr"
+C8,1,10uF,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,963-MSASL168BB5106KT,,"0,57 kr","0,57 kr"
+"C9,C10",2,18pF,Capacitor_SMD:C_0603_1608Metric,81-GCM1885C2A180JA6D,,"0,24 kr","0,48 kr"
+C13,1,100nF,Capacitor_SMD:C_0603_1608Metric,80-C0603C104J4RAC,,"0,13 kr","0,13 kr"
+D1,1,LED,LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder,,,,"0,00 kr"
+D3,1,SS14,Diode_SMD:D_SMA,512-SS14,,"1,82 kr","1,82 kr"
+D4,1,LED,Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,,,,"0,00 kr"
+J1,1,Conn_01x03_Pin,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,,,"0,00 kr"
+J2,1,Conn_02x07_Odd_Even,Connector_PinHeader_1.27mm:PinHeader_2x07_P1.27mm_Vertical_SMD,649-200211210014D1LF,,"10,50 kr","10,50 kr"
+J3,1,Conn_01x05_Pin,Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical,,,,"0,00 kr"
+M2,1,Motor_DC,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,426-FIT0774,,"9,35 kr","9,35 kr"
+Q1,1,Si2304DDS,Package_TO_SOT_SMD:SOT-23,78-SI2304DDS-T1-BE3,,"3,09 kr","3,09 kr"
+R1,1,1k,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,,,,"0,00 kr"
+"R3,R15",2,10k,Resistor_SMD:R_0603_1608Metric,652-CR0603FX-1002ELF,,"0,16 kr","0,32 kr"
+R4,1,330,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,652-CR0603FX-3300ELF,,"0,01 kr","0,01 kr"
+R9,1,100k,Resistor_SMD:R_0603_1608Metric,71-CRCW0603100KJNEAC,,"0,14 kr","0,14 kr"
+R14,1,330,Resistor_SMD:R_0603_1608Metric,652-CR0603FX-2200ELF,,"0,04 kr","0,04 kr"
+SW2,1,SW_Push,Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,,,,"0,00 kr"
+SW4,1,SW_DIP_x08,Button_Switch_THT:SW_DIP_SPSTx08_Piano_CTS_Series194-8MSTN_W7.62mm_P2.54mm,,,"13,50 kr","13,50 kr"
+U2,1,STM32L010C6T6,Package_QFP:LQFP-48_7x7mm_P0.5mm,511-STM32L010C6T6,,"16,16 kr","16,16 kr"
+U3,1,MCP1700x-3302E_DFN6,Package_DFN_QFN:DFN-6-1EP_2x2mm_P0.65mm_EP1x1.6mm,579-MCP1700T3302EMAY,,"5,10 kr","5,10 kr"
+Y1,1,32.768kHz,Niclas:32768_Kristall_Tub,710-830002995B,,"1,78 kr","1,78 kr"
+,,,,,,,
+,,,,,,Sum,"75,13 kr"
+,,,,,,Moms,"18,78 kr"
+,,,,,,,
+,,,,,,,
+,,,,,,PCB,"16,00 kr"
+,,,,,,Stencil,"6,22 kr"
+,,,,,,Frakt,"18,14 kr"
+,,,,,,Tull,"9,62 kr"
+,,,,,,,
+,,,,,,Tot,"143,90 kr"
