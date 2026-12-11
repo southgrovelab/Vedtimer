@@ -1,9 +1,21 @@
-# KiCad: lokal historik, backuper och autosave
-.history/
+# KiCad
 *-backups/
-_autosave-*
-fp-info-cache
+.history/
 *.lck
-
-# KiCad: personliga vyinställningar (zoom, synliga lager …)
+~*.lck
+fp-info-cache
 *.kicad_prl
+_autosave-*
+*.bak
+
+# Firmware-bygge
+build/
+
+# Slicer
+*.gcode
+*.bgcode
+
+# Operativsystem
+.DS_Store
+Thumbs.db
+desktop.ini
