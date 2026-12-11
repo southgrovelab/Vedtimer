@@ -58,6 +58,16 @@ I stället för en lysdiod som sticker upp genom locket är larmljuset ett böjl
 
 Via R4 får filamentet bara några mA, långt under märkströmmen 80 mA. Det lyser därför svagare än det kan, men strömmen ligger väl inom vad en STM32-pinne klarar. En framtida revision bör driva filamentet via en MOSFET, på samma sätt som vibrationsmotorn, för att få full ljusstyrka.
 
+Ljusstyrkan kan justeras genom att byta R4, utan att ändra kortet:
+
+| R4 | Ungefärlig ström | Kommentar |
+|---|---|---|
+| 330 Ω (standard) | några mA | behagligt ljus |
+| 150 Ω | cirka 4–5 mA | tydligt starkare |
+| 68 Ω | cirka 8–10 mA | ungefär max för vad en STM32-pinne bör leverera |
+
+Strömmarna är uppskattningar. Mät gärna med en multimeter för att vara säker. Gå inte under cirka 68 Ω.
+
 ## Programmera kortet
 
 1. Anslut ST-Link till J2 och sätt i batterierna.
