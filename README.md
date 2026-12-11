@@ -58,6 +58,16 @@ Instead of a single LED sticking up through the lid, the alarm light is a flexib
 
 Through R4 the filament gets only a few mA, far below its 80 mA rating. It is therefore dimmer than it could be, but the current stays well within what an STM32 pin may supply. A future revision should drive the filament through a MOSFET, as the vibration motor is driven, to reach full brightness.
 
+The brightness can be adjusted by changing R4, without changing the board:
+
+| R4 | Approximate current | Note |
+|---|---|---|
+| 330 Ω (default) | a few mA | soft light |
+| 150 Ω | about 4–5 mA | clearly brighter |
+| 68 Ω | about 8–10 mA | about the most an STM32 pin should supply |
+
+The currents are estimates; measure with a multimeter to be sure. Do not go below about 68 Ω.
+
 ## Programming the board
 
 1. Connect the ST-Link to J2 and insert the batteries.
