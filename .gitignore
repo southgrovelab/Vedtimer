@@ -1,0 +1,9 @@
+# KiCad: lokal historik, backuper och autosave
+.history/
+*-backups/
+_autosave-*
+fp-info-cache
+*.lck
+
+# KiCad: personliga vyinställningar (zoom, synliga lager …)
+*.kicad_prl
