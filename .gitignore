@@ -1,0 +1,19 @@
+# KiCad
+*-backups/
+*.lck
+~*.lck
+fp-info-cache
+*.kicad_prl
+_autosave-*
+\#auto_saved_files\#
+*.bak
+*-bak
+
+# Slicer
+*.gcode
+*.bgcode
+
+# Operativsystem
+.DS_Store
+Thumbs.db
+desktop.ini
