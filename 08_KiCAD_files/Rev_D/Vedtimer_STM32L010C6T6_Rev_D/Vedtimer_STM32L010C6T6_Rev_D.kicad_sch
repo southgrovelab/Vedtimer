@@ -5,11 +5,7 @@
 	(uuid "9f9f2346-9fc0-4e74-92f9-926504659129")
 	(paper "A3")
 	(title_block
-		(title "Vedtimer_STM32L010C6T6")
 		(date "2026-08-25")
-		(rev "C")
-		(company "Pickels 3D LAB")
-		(comment 9 "Niclas Söderlund")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x03_Pin"
@@ -2148,6 +2144,172 @@
 					(at 3.81 0 180)
 					(length 2.54)
 					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Jumper:Jumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Jumper_2_Open"
+				(at 0 -2.286 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Jumper, 2-pole, open"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Jumper* TestPoint*2Pads* TestPoint*Bridge*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Jumper_2_Open_0_0"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_2_Open_0_1"
+				(arc
+					(start -1.524 1.27)
+					(mid 0 1.778)
+					(end 1.524 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5649,8 +5811,8 @@
 		(uuid "48d73479-40cc-44d7-88a6-aa2f37b24c34")
 	)
 	(rectangle
-		(start 171.958 199.644)
-		(end 235.712 230.632)
+		(start 19.685 208.915)
+		(end 164.465 276.86)
 		(stroke
 			(width 0)
 			(type dash)
@@ -5719,6 +5881,27 @@
 		)
 		(uuid "33a2349c-9112-4db9-8948-ce510ad4065a")
 	)
+	(text "Changed to in Rev E ->"
+		(exclude_from_sim no)
+		(at 58.42 234.315 0)
+		(effects
+			(font
+				(size 3 3)
+			)
+			(justify left top)
+		)
+		(uuid "3dcc6602-572a-471c-be84-af0e5c6b281b")
+	)
+	(text "LED-attension"
+		(exclude_from_sim no)
+		(at 33.02 213.995 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+		)
+		(uuid "60368c42-d763-46d5-a30c-c718f085bd8e")
+	)
 	(text "Placera C14 så \nnära M2 som möjligt"
 		(exclude_from_sim no)
 		(at 369.824 43.434 0)
@@ -5743,6 +5926,17 @@
 			(justify left)
 		)
 		(uuid "8adca344-2e71-4af9-a5bb-e810d79794c5")
+	)
+	(text "Hight, full styrka\nMatning 3.3V\nFörbrukning 0.08A, 3.0V\nMotstånd = 0.3V / 0.08A = 3.75 Ohm (3.9 Ohm)\nEffekt över motstånd = 0.08*0.3 = 0.024W\n\nMedium, halv ljusstyrka\nMatning 3.3V\nFörbrukning 0.04A, 3.0V\nMotstånd = 0.3V / 0.04A = 7.5 Ohm\nEffekt över motstånd = 0.04*0.3 = 0.012W\n\nLow, svag ljusstyrka\nMatning 3.3V\nFörbrukning 0.02A, 3.0V\nMotstånd = 0.3V / 0.02A = 15 Ohm (Kanske uppåt 22 eller 33 Ohm)\nEffekt över motstånd = 0.02*0.3 = 0.006W"
+		(exclude_from_sim no)
+		(at 325.755 112.395 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "8aee29fc-5b67-496a-959d-7fe9ed75a879")
 	)
 	(text "För varje DIP-switch, 1 till 6, som är \naktiverad så skall timer-tiden ökas på med 5 minuter.\nEx.\nBara DIP-switch 1 aktiverad, timer-tid = 5 minuter\nDIP-switch 1 och 2 aktiverade, timer-tid = 10 minuter o.s.v."
 		(exclude_from_sim no)
@@ -5811,6 +6005,12 @@
 		(uuid "2029213a-f5cb-473f-8eab-173797632603")
 	)
 	(junction
+		(at 299.085 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "23428aa3-c534-4abb-a242-85067fd5bef5")
+	)
+	(junction
 		(at 151.13 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5841,6 +6041,12 @@
 		(uuid "4af4acfc-e4f1-4d98-a7a9-3d17927365e1")
 	)
 	(junction
+		(at 124.46 249.555)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4e84722a-21c9-4ecc-bcdc-4cc56575ce75")
+	)
+	(junction
 		(at 347.98 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5869,6 +6075,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7b018781-d108-4874-ade1-fa3e490398e3")
+	)
+	(junction
+		(at 299.085 125.095)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7cd03109-3a35-4837-bc06-608796a1e4de")
 	)
 	(junction
 		(at 64.77 30.48)
@@ -5913,6 +6125,12 @@
 		(uuid "9f4be035-3f90-4b0f-aeea-11ea7881332d")
 	)
 	(junction
+		(at 280.035 164.465)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ab7ed489-62b3-4c49-8fb5-66bfcce181f1")
+	)
+	(junction
 		(at 39.37 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5935,6 +6153,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bab9c8f1-00b8-49c0-8854-4eaccfd15f5c")
+	)
+	(junction
+		(at 299.085 126.365)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce513975-063b-4166-b048-db68a1dd8e42")
 	)
 	(junction
 		(at 121.92 53.34)
@@ -5965,6 +6189,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ed4f0748-0f4a-4fd4-b6ac-ca2f369037e2")
+	)
+	(junction
+		(at 299.085 154.305)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ef865bce-ecc0-4a6c-9a05-dab531898dc8")
 	)
 	(junction
 		(at 43.18 30.48)
@@ -6190,7 +6420,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 214.63) (xy 198.12 214.63)
+			(xy 40.64 248.92) (xy 46.99 248.92)
 		)
 		(stroke
 			(width 0)
@@ -6257,6 +6487,16 @@
 			(type default)
 		)
 		(uuid "10cd3d5d-8c4f-4384-8eec-5e04b11c13bb")
+	)
+	(wire
+		(pts
+			(xy 245.11 164.465) (xy 266.065 164.465)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1306d8c4-be76-4a5b-8421-445e05222d55")
 	)
 	(wire
 		(pts
@@ -6380,6 +6620,16 @@
 	)
 	(wire
 		(pts
+			(xy 273.685 164.465) (xy 291.465 164.465)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20335438-4d54-447d-9df7-80be91a1547d")
+	)
+	(wire
+		(pts
 			(xy 101.6 40.64) (xy 101.6 29.21)
 		)
 		(stroke
@@ -6417,6 +6667,46 @@
 			(type default)
 		)
 		(uuid "264609e3-b66a-49a8-bc40-5960e7e53957")
+	)
+	(wire
+		(pts
+			(xy 124.46 262.255) (xy 124.46 266.065)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "264cd2c1-a962-4f7a-9649-a558c8ab3332")
+	)
+	(wire
+		(pts
+			(xy 307.975 135.255) (xy 307.975 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27277fc9-5488-47e4-b10a-82c47d5ef7a1")
+	)
+	(wire
+		(pts
+			(xy 143.51 238.76) (xy 143.51 244.475)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28425098-38e0-4897-92fd-6bcdc5ef2d6a")
+	)
+	(wire
+		(pts
+			(xy 299.085 134.62) (xy 299.085 141.605)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ac8427e-a389-4935-94e5-834b72078c30")
 	)
 	(wire
 		(pts
@@ -6480,6 +6770,26 @@
 	)
 	(wire
 		(pts
+			(xy 307.975 154.305) (xy 299.085 154.305)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d30653c-6d4c-4b91-bb41-36a1e0cc427b")
+	)
+	(wire
+		(pts
+			(xy 299.085 169.545) (xy 299.085 180.975)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d43d09f-caaa-4987-81c3-fb64f5714d45")
+	)
+	(wire
+		(pts
 			(xy 45.72 35.56) (xy 46.99 35.56)
 		)
 		(stroke
@@ -6510,6 +6820,16 @@
 	)
 	(wire
 		(pts
+			(xy 307.975 152.4) (xy 307.975 154.305)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ef8041b-f864-45e3-ae64-e423033879a9")
+	)
+	(wire
+		(pts
 			(xy 331.47 48.26) (xy 331.47 38.1)
 		)
 		(stroke
@@ -6527,6 +6847,16 @@
 			(type default)
 		)
 		(uuid "411f29d3-9f71-4280-8b0c-e41759cb2868")
+	)
+	(wire
+		(pts
+			(xy 280.035 177.165) (xy 280.035 180.975)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43f04c44-534d-458b-8f65-159782079ca2")
 	)
 	(wire
 		(pts
@@ -6600,6 +6930,16 @@
 	)
 	(wire
 		(pts
+			(xy 307.975 126.365) (xy 299.085 126.365)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d3f6912-13d8-4ef3-952b-6a7823d4e3c7")
+	)
+	(wire
+		(pts
 			(xy 82.55 30.48) (xy 82.55 33.02)
 		)
 		(stroke
@@ -6617,6 +6957,26 @@
 			(type default)
 		)
 		(uuid "507e8681-8ed7-4412-9733-f5bf2af92fdb")
+	)
+	(wire
+		(pts
+			(xy 143.51 228.6) (xy 143.51 231.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51009c44-0c9e-447e-826f-8c96e6363376")
+	)
+	(wire
+		(pts
+			(xy 299.085 124.46) (xy 299.085 125.095)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51f5eb5f-b9ab-44aa-81d3-6d5461ad82af")
 	)
 	(wire
 		(pts
@@ -6670,6 +7030,16 @@
 	)
 	(wire
 		(pts
+			(xy 299.085 151.765) (xy 299.085 154.305)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b6429b3-3111-4534-8d19-12509c4f31c3")
+	)
+	(wire
+		(pts
 			(xy 101.6 53.34) (xy 111.76 53.34)
 		)
 		(stroke
@@ -6687,6 +7057,16 @@
 			(type default)
 		)
 		(uuid "5bb59efb-9768-491f-ae0f-2ac9aaf9a4f1")
+	)
+	(wire
+		(pts
+			(xy 299.085 157.48) (xy 299.085 159.385)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bfcb9d6-6099-46e1-bee0-cddde9549588")
 	)
 	(wire
 		(pts
@@ -6850,6 +7230,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 219.075) (xy 143.51 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c8428b9-c308-4508-8bbc-a1263a629e38")
+	)
+	(wire
+		(pts
 			(xy 147.32 109.22) (xy 157.48 109.22)
 		)
 		(stroke
@@ -6900,7 +7290,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 214.63) (xy 184.15 214.63)
+			(xy 27.94 248.92) (xy 33.02 248.92)
 		)
 		(stroke
 			(width 0)
@@ -7058,6 +7448,17 @@
 		)
 		(uuid "831c71be-53a5-4157-bec7-90227882a738")
 	)
+	(polyline
+		(pts
+			(xy 82.55 240.665) (xy 82.55 258.445)
+		)
+		(stroke
+			(width 1)
+			(type dot)
+			(color 255 9 5 1)
+		)
+		(uuid "837ecce5-ba8e-420e-91e8-1aae19f01990")
+	)
 	(wire
 		(pts
 			(xy 151.13 53.34) (xy 156.21 53.34)
@@ -7110,6 +7511,16 @@
 	)
 	(wire
 		(pts
+			(xy 290.83 157.48) (xy 299.085 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8812daae-9618-411f-9fde-86042ada7cb6")
+	)
+	(wire
+		(pts
 			(xy 185.42 92.71) (xy 193.04 92.71)
 		)
 		(stroke
@@ -7137,6 +7548,16 @@
 			(type default)
 		)
 		(uuid "899a8d33-3d35-4ead-b563-033b07771d4b")
+	)
+	(wire
+		(pts
+			(xy 299.085 125.095) (xy 299.085 126.365)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c893e33-7f6c-495b-a048-a94cea8481d3")
 	)
 	(wire
 		(pts
@@ -7170,13 +7591,23 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 219.71) (xy 179.07 214.63)
+			(xy 27.94 254) (xy 27.94 248.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "91cc043f-aa12-4b7d-8139-4b244262a75a")
+	)
+	(wire
+		(pts
+			(xy 299.085 126.365) (xy 299.085 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91ef78c4-5efb-4513-9e16-887a16cdcfdb")
 	)
 	(wire
 		(pts
@@ -7217,6 +7648,16 @@
 			(type default)
 		)
 		(uuid "960b69c1-0007-42d9-8559-c5ac3943638d")
+	)
+	(wire
+		(pts
+			(xy 290.83 127) (xy 290.83 125.095)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96c2e3a3-184c-4c29-b2f7-55a8138f0aa0")
 	)
 	(wire
 		(pts
@@ -7360,7 +7801,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 214.63) (xy 227.33 214.63)
+			(xy 54.61 248.92) (xy 76.2 248.92)
 		)
 		(stroke
 			(width 0)
@@ -7397,6 +7838,16 @@
 			(type default)
 		)
 		(uuid "be338db8-fda1-4ddd-b91a-1afeaaf96dbc")
+	)
+	(wire
+		(pts
+			(xy 299.085 154.305) (xy 299.085 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be8d7bfe-a7be-40e6-926e-26b7c86e7381")
 	)
 	(wire
 		(pts
@@ -7457,6 +7908,16 @@
 			(type default)
 		)
 		(uuid "c1f24f5c-38a3-41a1-814b-ebf142afb096")
+	)
+	(wire
+		(pts
+			(xy 290.83 151.765) (xy 290.83 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c544b9dd-c246-4a6e-99c0-727aa455e166")
 	)
 	(wire
 		(pts
@@ -7530,6 +7991,16 @@
 	)
 	(wire
 		(pts
+			(xy 290.83 125.095) (xy 299.085 125.095)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd30baac-c8be-476d-a04d-12a76f354afe")
+	)
+	(wire
+		(pts
 			(xy 34.29 30.48) (xy 39.37 30.48)
 		)
 		(stroke
@@ -7550,6 +8021,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 254.635) (xy 143.51 266.065)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cec315ab-f9ee-4ffe-81c1-5edef05d2b3a")
+	)
+	(wire
+		(pts
 			(xy 248.92 34.29) (xy 261.62 34.29)
 		)
 		(stroke
@@ -7557,6 +8038,16 @@
 			(type default)
 		)
 		(uuid "cf4f57fa-5c3a-4f90-aab5-1e5deaacdde5")
+	)
+	(wire
+		(pts
+			(xy 89.535 249.555) (xy 110.49 249.555)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cff2cb1a-94b1-4b3a-bdf6-a0f7a1761c89")
 	)
 	(wire
 		(pts
@@ -7577,6 +8068,26 @@
 			(type default)
 		)
 		(uuid "d1bc643e-c134-4977-b2a1-1dc71638d933")
+	)
+	(wire
+		(pts
+			(xy 307.975 127.635) (xy 307.975 126.365)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1d3980c-0c71-4bcd-a512-1ebe75bce98a")
+	)
+	(wire
+		(pts
+			(xy 280.035 164.465) (xy 280.035 169.545)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d240c1e7-61b0-42ea-a164-a799eb816b21")
 	)
 	(wire
 		(pts
@@ -7610,6 +8121,16 @@
 	)
 	(wire
 		(pts
+			(xy 290.83 134.62) (xy 290.83 141.605)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5ac998d-9852-4491-9986-d563a0b6ed00")
+	)
+	(wire
+		(pts
 			(xy 294.64 229.87) (xy 294.64 232.41)
 		)
 		(stroke
@@ -7617,6 +8138,16 @@
 			(type default)
 		)
 		(uuid "d826f283-474b-430d-be0b-f7b20a46a4a7")
+	)
+	(wire
+		(pts
+			(xy 118.11 249.555) (xy 135.89 249.555)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8f62085-40a7-4bd5-afe7-ef834bdf470e")
 	)
 	(wire
 		(pts
@@ -7690,6 +8221,16 @@
 	)
 	(wire
 		(pts
+			(xy 299.085 114.935) (xy 299.085 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6490cfe-2c3d-42d8-8a27-c5ee3f349ee6")
+	)
+	(wire
+		(pts
 			(xy 185.42 78.74) (xy 185.42 82.55)
 		)
 		(stroke
@@ -7747,6 +8288,16 @@
 			(type default)
 		)
 		(uuid "ee2d6b3a-35a3-4b51-babe-33a066ada990")
+	)
+	(wire
+		(pts
+			(xy 124.46 249.555) (xy 124.46 254.635)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f05f70e5-5819-4cd8-9094-9aa3f133491b")
 	)
 	(wire
 		(pts
@@ -7970,7 +8521,7 @@
 		(uuid "31ca83b7-c300-4062-849e-7949e47e65ed")
 	)
 	(label "Attention_LED_Signal"
-		(at 227.33 214.63 180)
+		(at 76.2 248.92 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7989,6 +8540,16 @@
 		)
 		(uuid "48cbd0b3-8ca4-41b0-bd7a-a6a67678b2c0")
 	)
+	(label "High"
+		(at 290.83 140.335 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "48e35fdb-6013-46de-b29f-d4461fd4f6ce")
+	)
 	(label "GPIO_Motor_Out"
 		(at 298.45 68.58 0)
 		(effects
@@ -7998,6 +8559,16 @@
 			(justify left bottom)
 		)
 		(uuid "4e67231d-2193-41b8-83da-9065a7d97c20")
+	)
+	(label "Attention_LED_Signal"
+		(at 89.535 249.555 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4f90ce2f-6c13-4b74-8598-290cb6c2cafd")
 	)
 	(label "Pin_48"
 		(at 210.82 74.93 270)
@@ -8059,6 +8630,16 @@
 		)
 		(uuid "601304f7-2ff0-4197-b707-96f3d227f6a3")
 	)
+	(label "Medium"
+		(at 299.085 140.335 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "64dfe981-cf66-42cb-8997-e52b9625f81c")
+	)
 	(label "DIP3"
 		(at 240.03 105.41 180)
 		(effects
@@ -8078,6 +8659,16 @@
 			(justify right bottom)
 		)
 		(uuid "6a765cea-aa18-4156-80de-6f26bd0c453a")
+	)
+	(label "MOSFET_Gate"
+		(at 277.495 164.465 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "74abb0a8-7729-4603-a420-b6548e88e972")
 	)
 	(label "Pin_9"
 		(at 213.36 74.93 270)
@@ -8108,6 +8699,16 @@
 			(justify right bottom)
 		)
 		(uuid "7915693f-f869-4e77-b2d3-c99376f5a969")
+	)
+	(label "MOSFET_Gate"
+		(at 121.92 249.555 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7a3db47a-938f-42c4-afaf-59308b9054b5")
 	)
 	(label "DIP5"
 		(at 342.9 224.79 180)
@@ -8251,6 +8852,16 @@
 		)
 		(uuid "b50cc51d-de7c-4f3c-97cf-e380441e072c")
 	)
+	(label "Attention_LED_Signal"
+		(at 245.11 164.465 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c89d5a7c-e348-4221-bbdd-7015835cc31f")
+	)
 	(label "Pin_9"
 		(at 146.05 31.75 270)
 		(effects
@@ -8312,7 +8923,7 @@
 		(uuid "e4e63c9c-963f-471e-80c2-e64bccaec50e")
 	)
 	(label "To_LED"
-		(at 191.77 214.63 0)
+		(at 40.64 248.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8361,6 +8972,16 @@
 			(justify right bottom)
 		)
 		(uuid "f698c034-474f-4c53-ac49-48addd671d17")
+	)
+	(label "Low"
+		(at 307.975 140.335 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f7febb08-27d2-4ae0-aa26-b4f72e5d664d")
 	)
 	(label "SWCLK"
 		(at 240.03 128.27 180)
@@ -8918,6 +9539,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 299.085 114.935 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0ff390b0-0d88-4f5c-be09-ecfff2c4f0d6")
+		(property "Reference" "#PWR059"
+			(at 299.085 118.745 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 301.117 111.125 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 299.085 114.935 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.085 114.935 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 299.085 114.935 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1e183fcf-67a5-47b8-9973-bb296f53089c")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "#PWR059")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 101.6 44.45 0)
 		(unit 1)
@@ -9015,6 +9713,110 @@
 			(project "Vedtimer_STM32L010C6T6_Rev_D"
 				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
 					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 143.51 234.95 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "11096613-17f7-4616-a728-260b165340db")
+		(property "Reference" "R18"
+			(at 145.415 233.6799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "330"
+			(at 145.415 236.2199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 145.288 234.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 143.51 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier_Part_Number" "652-CR0603FX-2200ELF"
+			(at 143.51 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 143.51 234.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a62e02cd-55e9-459f-9b18-cf76e34f3b3a")
+		)
+		(pin "2"
+			(uuid "7cd8a582-eefb-49a3-8b25-bdc80b00c0ac")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -9227,6 +10029,121 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 143.51 224.79 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1e03aa96-0b7e-44d3-89c5-67eb1b8a77f0")
+		(property "Reference" "D5"
+			(at 147.32 225.1074 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 147.32 227.6474 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
+			(at 143.51 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 143.51 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 143.51 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part. No." ""
+			(at 143.51 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 143.51 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "da8f2320-5dd9-4f5c-a650-4820ac3dd90c")
+		)
+		(pin "1"
+			(uuid "88c75d07-3167-439e-ba42-21a2f1034827")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 39.37 41.91 0)
 		(unit 1)
@@ -9306,7 +10223,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 179.07 219.71 0)
+		(at 27.94 254 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9317,7 +10234,7 @@
 		(fields_autoplaced yes)
 		(uuid "23bf7029-02d8-47f1-bf0d-c0dd2fa9767c")
 		(property "Reference" "#PWR040"
-			(at 179.07 226.06 0)
+			(at 27.94 260.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9328,7 +10245,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 179.07 224.79 0)
+			(at 27.94 259.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9338,7 +10255,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 179.07 219.71 0)
+			(at 27.94 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9349,7 +10266,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 219.71 0)
+			(at 27.94 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9360,7 +10277,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 179.07 219.71 0)
+			(at 27.94 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9454,6 +10371,99 @@
 			(project "Vedtimer_STM32L010C6T6_Rev_D"
 				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
 					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 124.46 258.445 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "273796f8-edd7-47d9-b52a-17670736d256")
+		(property "Reference" "R17"
+			(at 127 257.1749 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 127 259.7149 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 122.682 258.445 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 258.445 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 124.46 258.445 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier_Part_Number" "652-CR0603FX-1002ELF"
+			(at 124.46 258.445 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6903018b-1e79-4404-bd7d-f6575a6945db")
+		)
+		(pin "2"
+			(uuid "e7fcac11-4f39-44c5-a89b-c551d8fe785c")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -9576,6 +10586,89 @@
 			(project "Vedtimer_STM32L010C6T6_Rev_D"
 				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
 					(reference "SW4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:Jumper_2_Open")
+		(at 290.83 146.685 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2e075373-1b46-4274-a02d-e8f36cd385a2")
+		(property "Reference" "JP1"
+			(at 292.735 145.4149 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Jumper_2_Open"
+			(at 292.735 147.9549 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 290.83 146.685 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 290.83 146.685 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Jumper, 2-pole, open"
+			(at 290.83 146.685 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "20b5109c-2cd2-42fd-a428-ce5c7398eb6a")
+		)
+		(pin "1"
+			(uuid "6edd62be-c213-4314-b78b-ff6670ac0a49")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -9984,18 +11077,18 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 201.93 214.63 90)
+		(at 50.8 248.92 90)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "3e9c9fe1-b5ca-4bfb-b89c-90a12c948975")
 		(property "Reference" "R4"
-			(at 201.93 208.28 90)
+			(at 50.8 242.57 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10005,7 +11098,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 201.93 210.82 90)
+			(at 50.8 245.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10015,7 +11108,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 201.93 216.408 90)
+			(at 50.8 250.698 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10026,7 +11119,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 214.63 0)
+			(at 50.8 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10037,7 +11130,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 201.93 214.63 0)
+			(at 50.8 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10048,7 +11141,7 @@
 			)
 		)
 		(property "Supplier_Part_number" "652-CR0603FX-3300ELF"
-			(at 201.93 214.63 90)
+			(at 50.8 248.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10059,7 +11152,7 @@
 			)
 		)
 		(property "Manufacturer" "Bourns"
-			(at 201.93 214.63 90)
+			(at 50.8 248.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10181,6 +11274,116 @@
 			(project "Vedtimer_STM32L010C6T6_Rev_D"
 				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
 					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:AO3400A")
+		(at 296.545 164.465 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "48072a09-3fcf-4a70-8183-bdd84d30f3a0")
+		(property "Reference" "Q3"
+			(at 302.895 163.1949 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Si2304DDS"
+			(at 302.895 165.7349 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 301.625 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/65175/si2304dds.pdf"
+			(at 301.625 168.275 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 296.545 164.465 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier_Part_Number" "78-SI2304DDS-T1-BE3"
+			(at 296.545 164.465 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 296.545 164.465 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "cb9649f3-242a-409c-98ed-6939e166b7f9")
+		)
+		(pin "2"
+			(uuid "93a81fd0-74ce-4691-a297-5fcf6bca55f6")
+		)
+		(pin "1"
+			(uuid "6a551f03-5599-4ab8-aab7-6d151fd7c557")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "Q3")
 					(unit 1)
 				)
 			)
@@ -10413,6 +11616,116 @@
 			(project "Vedtimer_STM32L010C6T6_Rev_D"
 				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
 					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:AO3400A")
+		(at 140.97 249.555 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4fd1a7e7-f8a0-4cdd-8e2c-06da6a756611")
+		(property "Reference" "Q2"
+			(at 147.32 248.2849 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Si2304DDS"
+			(at 147.32 250.8249 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 146.05 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/65175/si2304dds.pdf"
+			(at 146.05 253.365 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 140.97 249.555 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier_Part_Number" "78-SI2304DDS-T1-BE3"
+			(at 140.97 249.555 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 140.97 249.555 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "0f6d4aeb-fc3c-4c94-8470-b8d39ae7e76b")
+		)
+		(pin "2"
+			(uuid "ca485aab-e45a-4f0c-8323-fd69c8df0774")
+		)
+		(pin "1"
+			(uuid "0de74062-d8f3-4258-b002-b13a6aacdb40")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -10799,6 +12112,99 @@
 			(project "Vedtimer_STM32L010C6T6_Rev_D"
 				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
 					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 280.035 173.355 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "612c6ef0-a19a-4657-88ae-4572d90ed46d")
+		(property "Reference" "R20"
+			(at 282.575 172.0849 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 282.575 174.6249 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 278.257 173.355 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 280.035 173.355 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 280.035 173.355 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier_Part_Number" "652-CR0603FX-1002ELF"
+			(at 280.035 173.355 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8c7be103-5f15-49f8-8130-fb841ee5d0aa")
+		)
+		(pin "2"
+			(uuid "a58b5644-f480-411d-9cba-593460b153ba")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -11940,18 +13346,18 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 187.96 214.63 0)
+		(at 36.83 248.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
+		(in_bom no)
+		(on_board no)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "901d9441-bfb9-4354-8236-1e59d3077e0e")
 		(property "Reference" "D4"
-			(at 186.3725 208.28 0)
+			(at 35.2425 242.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11961,7 +13367,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 186.3725 210.82 0)
+			(at 35.2425 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11971,7 +13377,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
-			(at 187.96 214.63 0)
+			(at 36.83 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11982,7 +13388,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 214.63 0)
+			(at 36.83 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11993,7 +13399,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 187.96 214.63 0)
+			(at 36.83 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12004,7 +13410,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 187.96 214.63 0)
+			(at 36.83 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12015,7 +13421,7 @@
 			)
 		)
 		(property "Mouser Part. No." ""
-			(at 187.96 214.63 0)
+			(at 36.83 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12026,7 +13432,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 187.96 214.63 0)
+			(at 36.83 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12131,6 +13537,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 124.46 266.065 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9a5a1fdc-eae4-4197-bdb6-26d5aa9f9873")
+		(property "Reference" "#PWR066"
+			(at 124.46 272.415 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 124.46 271.145 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 266.065 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 266.065 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 124.46 266.065 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4b63cc55-dd3e-45fe-a1a3-0624912f234c")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "#PWR066")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 116.84 55.88 0)
 		(unit 1)
 		(body_style 1)
@@ -12208,6 +13692,89 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:Jumper_2_Open")
+		(at 307.975 147.32 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a24069a8-be7e-4202-b645-660aa85ae974")
+		(property "Reference" "JP3"
+			(at 309.88 146.0499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Jumper_2_Open"
+			(at 309.88 148.5899 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 307.975 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 307.975 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Jumper, 2-pole, open"
+			(at 307.975 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "20b5109c-2cd2-42fd-a428-ce5c7398eb6a")
+		)
+		(pin "1"
+			(uuid "6edd62be-c213-4314-b78b-ff6670ac0a49")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "JP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 236.22 26.67 0)
 		(unit 1)
@@ -12279,6 +13846,108 @@
 			(project "Vedtimer_STM32L010C6T6_Rev_D"
 				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
 					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 269.875 164.465 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a564cb0d-b4d8-47c0-a1cf-32a1da789212")
+		(property "Reference" "R19"
+			(at 269.875 158.115 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 269.875 160.655 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 269.875 166.243 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.875 164.465 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 269.875 164.465 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier_Part_Number" "652-CR0603FX-2200ELF"
+			(at 269.875 164.465 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 269.875 164.465 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b054371e-85a7-40c6-b6ff-920e700e1d5d")
+		)
+		(pin "2"
+			(uuid "7f388d6f-da7b-40cc-a8a7-bf862b5ec7ec")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -12962,6 +14631,559 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 143.51 219.075 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b8e1aa49-4be2-4dac-8b67-139c7af829af")
+		(property "Reference" "#PWR058"
+			(at 143.51 222.885 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 145.542 215.265 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 219.075 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 219.075 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 143.51 219.075 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e1a06f73-b498-4bfb-8ac9-01eb23dcc9e8")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 299.085 120.65 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b948ef1f-9903-4b40-99e4-246667e521c0")
+		(property "Reference" "D6"
+			(at 302.895 120.9674 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 302.895 123.5074 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
+			(at 299.085 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.085 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 299.085 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 299.085 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part. No." ""
+			(at 299.085 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 299.085 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ec295ef5-c826-4224-a02e-0b7b10dfef71")
+		)
+		(pin "1"
+			(uuid "8b4ebe52-7e38-4bc8-837b-1f7a8cd13982")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 143.51 266.065 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b98fbc38-5a42-4412-a3a8-a6f655467a76")
+		(property "Reference" "#PWR063"
+			(at 143.51 272.415 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 143.51 271.145 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 266.065 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 266.065 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 143.51 266.065 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2e89d6ed-ed01-4ab7-ba47-e7814bb2337d")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "#PWR063")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 114.3 249.555 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bae43b40-2bad-4f8c-9c54-6161a6c465a6")
+		(property "Reference" "R16"
+			(at 114.3 243.205 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 114.3 245.745 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 114.3 251.333 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 249.555 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 114.3 249.555 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier_Part_Number" "652-CR0603FX-2200ELF"
+			(at 114.3 249.555 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 114.3 249.555 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c2cf11f4-31c3-4b68-b589-c3b487b3a182")
+		)
+		(pin "2"
+			(uuid "3da0d875-21b0-4efa-b410-f05e65dda908")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 280.035 180.975 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "be06d844-5789-4eab-8332-2870eb8302da")
+		(property "Reference" "#PWR067"
+			(at 280.035 187.325 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 280.035 186.055 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 280.035 180.975 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 280.035 180.975 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 280.035 180.975 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c6ce905-3829-49f6-ba21-31028a55647b")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "#PWR067")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 290.83 130.81 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bf0799c6-5cd1-4616-9519-8de598236640")
+		(property "Reference" "R22"
+			(at 292.735 129.5399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "3R9"
+			(at 283.21 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 292.608 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 290.83 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 290.83 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier_Part_Number" "652-CR0603FX-2200ELF"
+			(at 290.83 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 290.83 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0bc724cc-17c0-44ad-a63c-97c04d836371")
+		)
+		(pin "2"
+			(uuid "5806352b-af25-462e-9e6c-0f38fea9b171")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 384.81 222.25 0)
 		(unit 1)
@@ -13108,6 +15330,110 @@
 			(project "Vedtimer_STM32L010C6T6_Rev_D"
 				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
 					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 307.975 131.445 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c39dbd06-e8d8-44a6-88d4-bd3a82d25706")
+		(property "Reference" "R23"
+			(at 310.515 130.1749 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "33"
+			(at 310.515 132.7149 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 309.753 131.445 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 307.975 131.445 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 307.975 131.445 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier_Part_Number" "652-CR0603FX-2200ELF"
+			(at 307.975 131.445 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 307.975 131.445 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0107998a-e45f-46fd-8913-aa483d1b779d")
+		)
+		(pin "2"
+			(uuid "02ec35c1-7960-4fe1-895d-94b80e395057")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -13416,6 +15742,88 @@
 			(project "Vedtimer_STM32L010C6T6_Rev_D"
 				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:Jumper_2_Open")
+		(at 299.085 146.685 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d3d2cba7-4816-4987-9e0a-b95825d9a047")
+		(property "Reference" "JP2"
+			(at 300.99 145.4149 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Jumper_2_Open"
+			(at 300.99 147.9549 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 299.085 146.685 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.085 146.685 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Jumper, 2-pole, open"
+			(at 299.085 146.685 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "20b5109c-2cd2-42fd-a428-ce5c7398eb6a")
+		)
+		(pin "1"
+			(uuid "6edd62be-c213-4314-b78b-ff6670ac0a49")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -14624,6 +17032,188 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 299.085 130.81 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f5bb3c34-f589-49e9-aae7-c9b2229a8cb2")
+		(property "Reference" "R21"
+			(at 301.625 129.5399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10"
+			(at 301.625 132.0799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 300.863 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.085 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 299.085 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier_Part_Number" "652-CR0603FX-2200ELF"
+			(at 299.085 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 299.085 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f76bab89-7d61-457a-aaa1-a28470b6cde7")
+		)
+		(pin "2"
+			(uuid "f1c77c00-9575-4360-a099-03bae82e0763")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 299.085 180.975 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f6df25d5-7bb6-4be7-9cc9-fc36046ddc45")
+		(property "Reference" "#PWR068"
+			(at 299.085 187.325 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 299.085 186.055 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 299.085 180.975 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.085 180.975 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 299.085 180.975 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f36649ac-aabb-4108-b789-7e57da8ff13b")
+		)
+		(instances
+			(project "Vedtimer_STM32L010C6T6_Rev_D"
+				(path "/9f9f2346-9fc0-4e74-92f9-926504659129"
+					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Crystal")
 		(at 157.48 116.84 90)
 		(unit 1)
@@ -14993,21 +17583,22 @@
 		(file
 			(name "creator.kicad_wks")
 			(type worksheet)
-			(data |KLUv/WDqCe0VAAbfYSEA1TZqxbIGozmDCYide9QAMASOQCXjaZ1xhcks/f+EgglXAFEAWwAj/sdf
-				iZ+zuXnSJu8m2zHzGhcLGK1mcz68IievWMAq2l66nx/5EwCAQAl6/8xqUipDZfw39IxYUp3x2+yk
-				bwiAQCGjlFp11ibx/WQPEQCBj0eUCS14PYTfN6kFCDyJNbSx2h9cUpTqH/l/j00Lqz0x0iiD5H3r
-				pefsZMbgiz17Uh4Qi1+7+PfbOd8hCcLZNtVP+jhisHbtkPTL6klpf7b/oaj20ZIPeg5Uvx0z1nT2
-				0k4o3GSblG4lFPHXV+0uHCXklCyj2kGrq7VJI5KuQuEumcWm6BymAVZhPSnVqkMjshPnbYsMZ6lU
-				OtOgE/52kXMmZX/SwSZp7n9AHaw23UgV6/kFgQIikfFbz4o5q+vSslqnlmlVrYeKaVa1rqpZ9FCn
-				Rb0IByGRthyxYlZMZJtAJApEw9smHsc1KllmVRdki3CPjnEZ4BXt30ZUk3IPr/PEv16l4e1351QE
-				hpMg7AKAi6ARSYUUTUkKkhQyzAGQRIToWAfdgYDmcN8XIQQI0AdAAIm1i31BV6e87j2nQMKdaY6k
-				BwWQDrjptAratJwioSyiSCjEVnqdOtPwMEhh7vtF2g6qId1eYYdMc6IfYmGCsBnIsTVPj7MAGTh0
-				p7MbK9Mas0zclsgvoEArtVZlRzhlzy7rJULgQjitgdw6rlh7KB6EFZYsJfTijuIoAfbFYC4w63Nz
-				AIIedaVEtmTxIsnmLCX7Z/Aahg3jYWOZgo9gImQyQeUTQ0YYoJeZmZ/FAybkEIBfkjuRoefTGSfe
-				k11YZb4lvGWNAiVU+USH6oBMWyM7EQ4Coj3Cqzjk2kF19xo9l02HL8vUiwJ+1A6X3GISHTr1Ctg2
-				WB32UWpdX6Nju9RO7xKFNL4//vddi0CMD1oF|
+			(data |KLUv/WAFCmUXAObgZyEA1TZqxSYpBF8GE+D3cqqIcgxMWKRjSJxxhcks/f+EgglcAFcAYQBOfuWH
+				nkn8j0ETf4dzM61dXk7+SO83PhauWtHuvHhFXt6xcFW1vXTPH/kTAICACXo/aUUr5VEZ/xXdG02q
+				M/4ve+kcAiBQwGqtlqW2S3zP7CECIHB+RJ74hfdDCPdPkOeyXTOSvZqCIEirBQh8iTe1L9snNqlK
+				9Y/8wb+oddmmF2mUw/L+56bn7GXG4Y9Nm1KfEI9g+/j32zvfYgnC+Wuqv3SSxKFt22LpB6tprf35
+				+5OiOt3WjX87W8Xb797hBIaTQNyo/o/MeNPZzc9y0SyZpXQ5ccRgH2zdMtol5BcMozpSq0MraKVU
+				Nu6iZTxH1tgipsFVXU1rVVSITmAnrcscnobhuM006IX/58g5k7J/6WGTNgGBQmKR8X+eG5RWh0Ol
+				y7QLZi1VYIrKIuylsKzFYbqsO0H/PWcVljHBUBgNS0VYr7tUPmOKWh1Fm5DKzyRxg1oNJbNMKo0E
+				pMssnaZBOAyzqoM2ySiaZHvcR3jH728nKlqrJgmAkaDxQKYYIhopSFLIMAdgRITmyuadQwWG032+
+				qEefAUm1AgA8blLT8Im46r5AipAB/B3nCiwLDu5ADu/NuQqwbJ8lIRGoXHl+mykBZg0IxL0pQoMA
+				HAzVLdd6lglMmw0f7mL5+DLF427Q6cOHKtsM64dcn0SgGcr9qieMBw6BvWhvx3ZYyqpaS0ZZFsgS
+				UmgrWrjyQ1XJ80u9RAwUBKcdzGV3tdbeii+8apMp12XsL5osoJcRprBAgQYz8wOQ+qhLJrJJiy4i
+				OZpVsncG7sOIER4d9RR+BCRAJvJofSHUhQV6mTHtk3uZ5BQJ/Ce7JxKUf3TWwWuCOwbYyyocZcCA
+				Ai3zaFA7QtpqYCfAg4i4ZwgFp10rGFz5zM/L0OHrNf2igDdqp0se2ekPOeoQ3Ta6GvrQeneHKJov
+				66dgEYUm4iv+4103kRgfpgo=|
 			)
-			(checksum "92C5E6E99F041FDAF49E4E503993C4F6")
+			(checksum "8D5F1991D5659B78C96889AFB7744C57")
 		)
 	)
 )
