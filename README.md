@@ -68,6 +68,13 @@ The brightness can be adjusted by changing R4, without changing the board:
 
 The currents are estimates; measure with a multimeter to be sure. Do not go below about 68 Ω.
 
+The schematic has since been extended for the next board revision: the filament is switched by its own MOSFET (Q3) and the brightness is chosen with jumpers JP1–JP3 (3.9 Ω, 10 Ω or 33 Ω in series).
+
+<p align="center"><img src="10_Media/3D-box.png" alt="Vedtimer with the lid lifted: the LED filament lies in the white band below the lid, and the DIP switch cover is open" width="480"></p>
+<p align="center"><em>The LED filament runs in the white band below the lid. The side cover is open to show the DIP switch.</em></p>
+
+<p align="center"><img src="10_Media/PCB.png" alt="The Vedtimer circuit board with DIP switch, connectors and programming headers" width="560"></p>
+
 ## Programming the board
 
 1. Connect the ST-Link to J2 and insert the batteries.
