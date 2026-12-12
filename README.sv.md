@@ -68,6 +68,13 @@ Ljusstyrkan kan justeras genom att byta R4, utan att ändra kortet:
 
 Strömmarna är uppskattningar. Mät gärna med en multimeter för att vara säker. Gå inte under cirka 68 Ω.
 
+Schemat har sedan dess byggts ut inför nästa kortrevision: filamentet slås på och av med en egen MOSFET (Q3), och ljusstyrkan väljs med byglarna JP1–JP3 (3,9 Ω, 10 Ω eller 33 Ω i serie).
+
+<p align="center"><img src="10_Media/3D-box.png" alt="Vedtimer med locket lyft: LED-filamentet ligger i det vita bandet under locket och luckan till DIP-switchen är öppen" width="480"></p>
+<p align="center"><em>LED-filamentet ligger i det vita bandet under locket. Sidoluckan är öppen så att DIP-switchen syns.</em></p>
+
+<p align="center"><img src="10_Media/PCB.png" alt="Vedtimer-kortet med DIP-switch, kontakter och programmeringskontakter" width="560"></p>
+
 ## Programmera kortet
 
 1. Anslut ST-Link till J2 och sätt i batterierna.
